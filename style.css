@@ -10,9 +10,9 @@ body {
     min-height: 100vh;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     color: #704c57;
-    padding: 40px 0;
+    padding: 100px 0 80px;
 }
 
 .game-container {
