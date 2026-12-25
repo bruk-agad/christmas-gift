@@ -1,6 +1,6 @@
 * {
     margin: 0;
-    padding: 20px 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
@@ -12,6 +12,7 @@ body {
     justify-content: center;
     align-items: center;
     color: #704c57;
+    padding: 40px 0;
 }
 
 .game-container {
